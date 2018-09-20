@@ -1,6 +1,6 @@
 **Installing the Operating System for the Pi**
 
-We purchased a 16GB SDCard and installed Raspian onto it. Due to the short time available, we opted to install Raspian using NOOBS. The "New Out Of Box Software" made setting up the Raspberry Pi much easier. Moreover, we did not need to download any special imaging software and had a recovery interface which gave us a safety layer if anything goes wrong. Instruction on how to install NOOBS ://www.raspberrypi.org/documentation/installation/noobs.md
+We purchased a 16GB SDCard and installed Raspian onto it. Due to the short time available, we opted to install Raspian using NOOBS. The "New Out Of Box Software" made setting up the Raspberry Pi much easier. Moreover, we did not need to download any special imaging software and had a recovery interface which gave us a safety layer if anything goes wrong. Instructions on how to install NOOBS: https://www.raspberrypi.org/documentation/installation/noobs.md
 
 **Connecting to the Pi**
 
