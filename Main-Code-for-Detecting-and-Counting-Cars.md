@@ -58,4 +58,6 @@ cap.release()
 #close all the frames
 cv2.destroyAllWindows()
 ```
-As previously mentioned, we utilized OpenCV due to its open source nature. If we ran into any issues, we were sure to find a solution or some help online as many people use the same library to perform similar computer vision tasks. The bulk of our program made use of Afzal Ansari's program he created for the same purpose. The program can be found here: https://www.geeksforgeeks.org/opencv-python-program-vehicle-detection-video-frame/
+As previously mentioned, we utilized OpenCV due to its open source nature. If we ran into any issues, we were sure to find a solution or some help online as many people use the same library to perform similar computer vision tasks. 
+
+The bulk of our program made use of Afzal Ansari's program he created for the same purpose. The program can be found here: https://www.geeksforgeeks.org/opencv-python-program-vehicle-detection-video-frame/
