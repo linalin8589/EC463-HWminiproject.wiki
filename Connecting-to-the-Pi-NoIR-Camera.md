@@ -2,6 +2,6 @@
 
 Using the camera cable provided with the Pi NoIR Camera, we were able to physically connect the camera to the Pi.
 
-**Setting up the Camera Software**
+**Configuring the Camera Module**
 
 As per Professor Hirsch's instructions, we added `bcm2835-v4l2` to /etc/modules to access our camera. Once doing this, we used `sudo raspi-config` to make sure that our camera module was enabled and able to be used.
