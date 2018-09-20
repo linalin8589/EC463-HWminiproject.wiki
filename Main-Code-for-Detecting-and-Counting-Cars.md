@@ -55,5 +55,6 @@ foo.close()
 #release the videocapture object
 cap.release()
 #close all the frames
-cv2.destroyAllWindows()```
+cv2.destroyAllWindows()
+```
 sdfsa
